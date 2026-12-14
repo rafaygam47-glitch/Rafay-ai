@@ -1,0 +1,6 @@
+{
+  "name": "Foundry AI Studio",
+  "description": "Design, configure, test, and evaluate custom AI models powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
